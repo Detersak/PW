@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <div class="header-top">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-3">
+                    <div class="logo-box">
+                        <h1 class="logo">SoftByke</h1>
+                    </div>
+                </div>
+                <div class="col-6">
+                      <a href="https://www.gsuplementos.com.br/" target="_blank">
+                      <p><img src="imagens\groufe.png" alt="ad1" width="950" height="150"></p>
+                        </a>
+                    </div>
+                <div class="col-3">
+                    <div class="user-actions">
+                        <a href="#" class="action-link">LOGIN</a>
+                        <a href="#" class="action-link">REGISTER</a>
+                        <a href="#" class="action-link">CARRINHO</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            BICICLETAS
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="galeria.html">MTB</a></li>
+                            <li><a class="dropdown-item" href="galeria.html">BMX</a></li>
+                            <li><a class="dropdown-item" href="galeria.html">Elétricas</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            ALUGAR
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Diário</a></li>
+                            <li><a class="dropdown-item" href="#">Semanal</a></li>
+                            <li><a class="dropdown-item" href="#">Mensal</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            PARCERIAS
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Seja Parceiro</a></li>
+                            <li><a class="dropdown-item" href="#">Parceiros Atuais</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            SOBRE NÓS
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Nossa História</a></li>
+                            <li><a class="dropdown-item" href="#">Equipe</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            FALE CONOSCO
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Contato</a></li>
+                            <li><a class="dropdown-item" href="#">Suporte</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel - Bicicleta em Destaque -->
+    <div id="carouselDestaque" class="carousel slide carousel-destaque" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselDestaque" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselDestaque" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselDestaque" data-bs-slide-to="2"></button>
+        </div>
+        
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="carousel-content">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <div class="bike-image-placeholder">
+                                <div class="foto"><img src="imagens\imagem1.jpg" alt="bicicleta1" width="900" height="350"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bike-info">
+                                <h2>Bicicleta em destaque</h2>
+                                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla consectetur ipsum turpis in non risus.</p>
+                                <p>Viverra dapibus quis nunc risus vitae aliquam vitae non tellus vitae, augue bibendum magna aliquam risus aliquet elit risus vitae</p>
+                                <a href="galeria.html" class="btn btn-primary">Ver Galeria</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="carousel-item">
+                <div class="carousel-content">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <div class="bike-image-placeholder">
+                                <div class="foto"><img src="imagens\imagem24bmx.jpg" alt="bicicleta2"  width="900" height="350"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bike-info">
+                                <h2>Bicicleta Premium</h2>
+                                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque.</p>
+                                <p>Laudantium totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae</p>
+                                <a href="galeria.html" class="btn btn-primary">Ver Galeria</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="carousel-item">
+                <div class="carousel-content">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <div class="bike-image-placeholder">
+                                <div class="foto"><img src="imagens\imagem17eletrica.jpg" alt="bicicleta3"></div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="bike-info">
+                                <h2>Bike Esportiva</h2>
+                                <p>At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis.</p>
+                                <p>Praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint</p>
+                                <a href="galeria.html" class="btn btn-primary">Ver Galeria</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaque" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaque" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <div class="container-fluid my-4">
+        <div class="row">
+            
+            <!-- Coluna Esquerda - 8 colunas -->
+            <div class="col-md-8">
+                
+                <!-- Primeira linha: Dicas sobre manutenção e Avaliações -->
+                <div class="row mb-4">
+                    <!-- Dicas sobre manutenção -->
+                    <div class="col-md-6">
+                        <div class="manutencao">
+                            <div class="manutencao">
+                                <div class="manutencao"> <img src="imagens\bicicleta_em_manutencao.jpg" alt="" width="600" height="350"></div>
+                            </div>
+                            <div class="card-content">
+                                <small class="text-muted">Monday 31 August 2025</small>
+                                <h5>Dicas sobre manutenção</h5>
+                                <p>Sed urna massa adipiscing egestas accumsan aliquet mauris egestas turpis. Vitae pulvinar lobortis vel ut at. Sed facilisis vestibulum, sed bibendum. Vitae, tristique suspendisse condimentum pulvinar rutrum dui sed tincidunt...</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Avaliações -->
+                    <div class="col-md-6">
+                        <div class="avaliacoes-card">
+                            <div class="avaliacoes-header">
+                                <h6><span class="bike-icon">🚴</span> Avaliações</h6>
+                            </div>
+                            
+                            <div class="avaliacao-item">
+                                <div class="avaliacao-content">
+                                    <strong>Avaliação 1</strong>
+                                    <p class="small">Condimentum eget sed id justo tincidunt fames. Porttitor odio quam est, nec. Venenatis viverra aliquet sit...</p>
+                                </div>
+                            </div>
+                            
+                            <div class="avaliacao-item">
+                                <div class="avaliacao-content">
+                                    <strong>Avaliação 2</strong>
+                                    <p class="small">Porttitor odio quam est, nec. Venenatis viverra aliquet sit...</p>
+                                </div>
+                            </div>
+                            
+                            <div class="avaliacao-item">
+                                <div class="avaliacao-content">
+                                    <strong>Avaliação 3</strong>
+                                    <p class="small">Aliquet amet, a, arcu purus egestas mauris, enim, amet. odio quam est, nec. Venenatis...</p>
+                                </div>
+                            </div>
+                            
+                            <div class="text-end mt-3">
+                                <a href="#" class="btn btn-sm btn-outline-primary arrow-btn">→</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Segunda linha: Faça uma visita e Dúvidas Frequentes -->
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <div class="content-card">
+                            <div class="card-image-placeholder">
+                                <div class="placeholder-cross"></div>
+                            </div>
+                            <div class="card-content">
+                                <h5>Faça uma visita</h5>
+                                <p>Mauris egestas turpis. Vitae pulvinar lobortis vel ut at. Sed facilisis vestibulum, sed bibendum. Vitae, tristique suspendisse condimentum pulvinar rutrum dui sed tincidunt porta diam facilisis sit amet.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="content-card">
+                            <div class="card-image-placeholder">
+                                <div class="placeholder-cross"></div>
+                            </div>
+                            <div class="card-content">
+                                <h5>Dúvidas Frequentes</h5>
+                                <p>Condimentum eget sed id justo tincidunt fames. Porttitor odio quam est, nec. Venenatis viverra aliquet et quis accumsan penatibus ultrices ultrices mauris, enim, amet.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Terceira linha: Patrocinadores -->
+                <div class="row mb-4">
+                    <div class="col-md-6">
+                        <div class="sponsor-card">
+                            <div class="sponsor-placeholder">
+                                <div class="placeholder-cross"></div>
+                            </div>
+                            <div class="sponsor-content">
+                                <h6>Patrocinador3</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="sponsor-card">
+                            <div class="sponsor-placeholder">
+                                <div class="placeholder-cross"></div>
+                            </div>
+                            <div class="sponsor-content">
+                                <h6>Patrocinador4</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+            <!-- Sidebar Direita - 4 colunas -->
+            <div class="col-md-4">
+                
+                <!-- Produtos em Grid -->
+                <div class="products-grid mb-4">
+                    <div class="products-header">
+                        <h6><span class="bike-icon">🚴</span> Bicicletas</h6>
+                    </div>
+                    
+                    <!-- Primeira fileira de produtos -->
+                    <div class="row mb-3">
+                        <div class="col-4">
+                            <div class="product-item">
+                                <div class="product-image"></div>
+                                <p><img src="imagens\imagem1.jpg" alt=""></p>
+                                <p class="price">$ 231</p>
+                                <p class="product-name">Product name #1</p>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="product-item">
+                                <div class="product-image"></div>
+                                <p><img src="imagens\imagem14.jpg" alt=""></p>
+                                <p class="price">$ 800</p>
+                                <p class="product-name">Product name #2</p>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="product-item">
+                                <div class="product-image"></div>
+                                <p><img src="imagens\imagem7bmx.jpg" alt=""></p>
+                                <p class="price">$ 565</p>
+                                <p class="product-name">Product name #3</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Segunda fileira de produtos -->
+                    <div class="row">
+                        <div class="col-4">
+                            <div class="product-item">
+                                <div class="product-image "></div>
+                                <p><img src="imagens\imagem25bmx.jpg" alt=""></p>
+                                <p class="price">$ 231</p>
+                                <p class="product-name">Product name #1</p>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="product-item">
+                                <div class="product-image"></div>
+                                <p><img src="imagens\imagem20.jpg" alt=""></p>
+                                <p class="price">$ 800</p>
+                                <p class="product-name">Product name #2</p>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="product-item">
+                                <div class="product-image"></div>
+                                <p><img src="imagens\imagem6.jpg" alt=""></p>
+                                <p class="price">$ 565</p>
+                                <p class="product-name">Product name #3</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Propaganda 2 -->
+    <div class="propaganda2-section">
+        <div class="container">
+            <div class="propaganda-placeholder">
+                PROPAGANDA2
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row">
+                
+                <!-- Nossa missão -->
+                <div class="col-md-3">
+                    <h6>Nossa missão</h6>
+                    <p font="">Transformar a mobilidade urbana através de soluções sustentáveis e inovadoras. Há 5 anos democratizamos o acesso a bicicletas de qualidade, oferecendo venda, aluguel flexível e manutenção especializada.
+Com foco em tecnologias sustentáveis e atendimento personalizado, conectamos pessoas aos benefícios do ciclismo urbano, promovendo um estilo de vida mais ativo e contribuindo para cidades mais limpas e inteligentes.</p>
+                </div>
+                
+                <!-- INSTITUCIONAL -->
+                <div class="col-md-3">
+                    <h6>INSTITUCIONAL</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Products</a></li>
+                        <li><a href="#">Authors</a></li>
+                        <li><a href="#">Labels</a></li>
+                        <li><a href="#">News</a></li>
+                        <li><a href="#">Our Company</a></li>
+                        <li><a href="#">Shop</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Segunda coluna de links -->
+                <div class="col-md-3">
+                    <ul class="footer-links mt-4">
+                        <li><a href="#">Bitcoins</a></li>
+                        <li><a href="#">Versions</a></li>
+                        <li><a href="#">Messagetools</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Online</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Terceira coluna de links -->
+                <div class="col-md-3">
+                    <ul class="footer-links mt-4">
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Policy</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="small mb-0">©Mauris porttitor diam facilisis sit amet.</p>
+                    </div>
+                    <div class="col-md-6 text-end">
+                        <p class="small mb-0">Egestas sed massa enim tempor at enim dignissim ut. Sed mauris mi in cras rutrum tellus.</p>
+                    </div>
+                </div>
+                
+                <div class="contact-info text-center mt-3">
+                    <p class="small mb-0">📱</p>
+                </div>
+            </div>
+            
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body> 
+  </body>
+</html>
